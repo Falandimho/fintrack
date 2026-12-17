@@ -1,6 +1,6 @@
 # 💰 FinTrack API
 
-Swagger: https://fintrack--AnthonyFalador.replit.app/swagger-ui/index.html
+> ⚠️ **Este repositório contém só a primeira versão da API.** A versão atual do FinTrack, com back-end e front-end juntos, login com JWT, gráficos e Docker Compose, está em **[Falandimho/fintrack-app](https://github.com/Falandimho/fintrack-app)**.
 
 ### API REST para Controle Financeiro Pessoal
 
@@ -150,7 +150,7 @@ Evita expor diretamente as entidades do banco e melhora organização.
 
 ### 🔹 Clonar o projeto
 
-git clone https://github.com/seu-usuario/fintrack.git\
+git clone https://github.com/Falandimho/fintrack.git\
 cd fintrack
 
 ### 🔹 Configurar o banco
@@ -203,7 +203,6 @@ Durante o desenvolvimento deste projeto, pratiquei:
 ## 🔮 Melhorias Futuras
 
 -   Implementação de testes unitários
--   Documentação com Swagger/OpenAPI
 -   Dockerização
 -   Deploy em ambiente cloud
 -   Paginação e filtros
